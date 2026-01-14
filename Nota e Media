@@ -1,0 +1,19 @@
+programa {
+  funcao inicio() {
+    real n1, n2, n3, med
+
+    escreva("Digite sua primeira nota: ")
+    leia(n1)
+    escreva("Digite sua segunda nota: ")
+    leia(n2)
+    escreva("Digite sua terceira nota: ")
+    leia(n3)
+
+    med = (n1 + n2 + n3) / 3
+    escreva("Sua média é: ", med)
+    se(med >=7)
+    escreva(", Parabéns não fez mais que sua obrigação.")
+    senao
+    escreva(", Impressionante, voce calou a boca de todos que acreditaram em você.")
+  }
+}
